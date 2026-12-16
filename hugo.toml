@@ -1,0 +1,14 @@
+baseURL = "/"
+title = "JAYAM Class XII Chemistry Question Paper Generator"
+languageCode = "en-in"
+defaultContentLanguage = "en"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+[languages.en]
+  languageName = "English"
+  contentDir = "upstream/12th-chemistry/content.en"
+  weight = 1
+[build]
+  writeStats = false
+[params]
+  schoolName = "JAYAM Matric Higher Secondary School"
+  schoolLocation = "Sankarapuram – Kallakurichi District"

@@ -1,0 +1,1 @@
+This project links to the third-party textbook repository https://github.com/tnebooks/12th-chemistry. No complete textbook content is bundled. Check the upstream repository's licence and attribution terms before redistributing source material.

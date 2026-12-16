@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>JAYAM | Class XII Chemistry QP Generator</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">JAYAM MATRIC HIGHER SECONDARY SCHOOL · SANKARAPURAM</div>
+  <h1>Class XII Chemistry<br>Question Paper Generator</h1>
+  <p>Tamil Nadu State Board · Textbook-aligned practice papers</p>
+</header>
+<main class="layout">
+  <aside class="settings">
+    <h2>Paper settings</h2>
+    <label>Examination name<input id="exam" value="UNIT TEST"></label>
+    <div class="two">
+      <label>Date<input id="date" type="date"></label>
+      <label>Duration<select id="duration"><option>1 Hour</option><option>1½ Hours</option><option selected>3 Hours</option><option>3 Hours 15 Minutes</option></select></label>
+    </div>
+    <div class="field-head"><h3>Chapters</h3><div><button class="link" id="selectAll">Select all</button><button class="link" id="clearAll">Clear</button></div></div>
+    <div id="chapterList" class="chapter-list"></div>
+    <h3>Question count</h3>
+    <div class="counts">
+      <label>1 mark<input id="n1" type="number" min="0" max="60" value="15"></label>
+      <label>2 marks<input id="n2" type="number" min="0" max="40" value="6"></label>
+      <label>3 marks<input id="n3" type="number" min="0" max="30" value="6"></label>
+      <label>5 marks<input id="n5" type="number" min="0" max="20" value="5"></label>
+    </div>
+    <div id="markSummary" class="summary">Total: 70 marks · 32 questions</div>
+    <label>Difficulty<select id="difficulty"><option value="Mixed">Mixed – all levels</option><option>Easy</option><option>Moderate</option><option>Difficult</option></select></label>
+    <label>Question source<select id="source"><option value="both">Textbook bank + generated practice questions</option><option value="textbook">Textbook bank only</option><option value="generated">Generated practice questions only</option></select></label>
+    <label>Arrangement<select id="arrangement"><option value="marks">Group by marks</option><option value="chapter">Group by chapter</option><option value="random">Random order</option></select></label>
+    <button class="primary" id="generate">Generate question paper</button>
+    <p class="note">Generated questions are practice material, not official board questions. Teacher review is required before examination use.</p>
+  </aside>
+  <section class="workspace">
+    <div class="toolbar">
+      <button class="secondary" id="toggleKey">Show answer key</button>
+      <button class="secondary" id="printPaper">Print / Save PDF</button>
+      <button class="secondary" id="newSet">Generate another set</button>
+    </div>
+    <article id="paper" class="paper"><div class="empty"><h2>Ready to create your paper</h2><p>Select chapters and question settings, then click Generate question paper.</p></div></article>
+  </section>
+</main>
+<footer>JAYAM Matric Higher Secondary School · Academic question paper utility</footer>
+<script src="/js/chapters.js"></script>
+<script src="/js/questions.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

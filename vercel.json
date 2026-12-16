@@ -1,0 +1,6 @@
+{
+  "buildCommand": "bash scripts/build.sh",
+  "outputDirectory": "public",
+  "framework": "hugo",
+  "cleanUrls": true
+}
