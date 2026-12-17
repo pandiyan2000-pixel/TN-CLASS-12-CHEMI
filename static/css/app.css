@@ -1,0 +1,27 @@
+*{box-sizing:border-box} :root{--navy:#102a43;--blue:#1769aa;--ink:#172b4d;--muted:#64788d;--line:#d9e2ec;--bg:#f3f6fa}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,Arial,sans-serif}
+.hero{background:linear-gradient(120deg,#102a43,#1769aa);color:#fff;padding:28px max(20px,calc((100% - 1200px)/2))}
+.eyebrow{font-size:11px;letter-spacing:1.8px;font-weight:800;color:#c8e5ff}.hero h1{font-size:clamp(26px,4vw,38px);line-height:1.13;margin:8px 0}.hero p{margin:0;color:#dbeafe}
+.layout{max-width:1200px;margin:24px auto;padding:0 18px;display:grid;grid-template-columns:340px minmax(0,1fr);gap:20px}
+.settings,.paper{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 20px #17324d0a}.settings{padding:20px;height:max-content}
+h2{font-size:19px;margin:0 0 15px}h3{font-size:13px;margin:17px 0 8px}
+label{display:block;font-size:12px;font-weight:800;color:#53677d;margin:0 0 12px}
+input,select{display:block;width:100%;margin-top:5px;border:1px solid #cbd7e3;border-radius:8px;padding:9px;font:inherit;color:var(--ink);background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}.field-head{display:flex;align-items:center;justify-content:space-between}.field-head h3{margin:10px 0}
+.link{border:0;background:none;color:var(--blue);font-weight:800;cursor:pointer;padding:5px}.chapter-list{display:grid;grid-template-columns:1fr 1fr;gap:7px;max-height:245px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:9px}
+.chapter-list label{display:flex;gap:6px;align-items:flex-start;font-size:11px;margin:0;font-weight:650}.chapter-list input{width:auto;margin:2px 0 0}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.counts label{font-size:10px}.counts input{padding:7px 4px;text-align:center}
+.summary{background:#eef5fb;border-radius:8px;padding:9px 11px;font-size:12px;margin:4px 0 14px}
+button{cursor:pointer;border:0;border-radius:9px;padding:10px 13px;font-weight:800}.primary{width:100%;background:var(--blue);color:white;margin-top:5px}.secondary{background:#eaf2f9;color:var(--navy)}
+.note{font-size:11px;color:var(--muted);margin:12px 0 0}.workspace{min-width:0}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}
+.paper{padding:26px;min-height:520px}.empty{text-align:center;color:var(--muted);padding:80px 20px}
+.paper-head{text-align:center;border-bottom:2px solid #243b53;padding-bottom:14px;margin-bottom:17px}.paper-head h2{margin:0;font-size:20px}.paper-head h3{font-size:15px;margin:3px 0}.meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;margin-top:12px}
+.instructions{font-size:12px;margin:12px 0 18px}.section{margin:18px 0}.section h3{font-size:14px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.question{margin:12px 0;break-inside:avoid}.qline{display:flex;gap:8px}.qnum{font-weight:800;min-width:22px}.marks{margin-left:auto;white-space:nowrap;font-weight:800;font-size:12px}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin:5px 0 0 30px;font-size:12px}.answer{display:none;margin:6px 0 0 30px;padding:7px 9px;background:#f1f7fc;border-left:3px solid var(--blue);font-size:12px}
+.paper.show-key .answer{display:block}.chapter-tag{font-size:10px;color:var(--muted);margin:4px 0 0 30px}.source-note{font-size:10px;color:var(--muted);border-top:1px solid var(--line);margin-top:24px;padding-top:9px}
+footer{text-align:center;color:#74869a;font-size:11px;padding:18px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.settings{order:0}.workspace{order:1}.paper{padding:17px}}
+@media print{body{background:#fff}.hero,.settings,.toolbar,footer{display:none!important}.layout{display:block;margin:0;padding:0;max-width:none}.paper{border:0;box-shadow:none;padding:0}.answer{display:none!important}.paper.show-key .answer{display:block!important}.question{break-inside:avoid}.section{break-inside:auto}}
+
+.textbook{max-width:900px;margin:35px auto;background:white;padding:28px;border-radius:12px;line-height:1.7}.textbook img{max-width:100%;height:auto}.textbook table{border-collapse:collapse;width:100%}.textbook td,.textbook th{border:1px solid #d9e2ec;padding:7px}

@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Metallurgy",
+    "slug": "metallurgy",
+    "summary": "Ore concentration, roasting, calcination, reduction, Ellingham diagram and refining."
+  },
+  {
+    "name": "p-Block Elements \u2013 I",
+    "slug": "p-block-elements-i",
+    "summary": "Groups 13 and 14; electronic configuration, oxidation states, boron, borax, boric acid, diborane and aluminium compounds."
+  },
+  {
+    "name": "p-Block Elements \u2013 II",
+    "slug": "p-block-elements-ii",
+    "summary": "Groups 15, 16 and 17; nitrogen, ammonia, nitric acid, phosphorus, sulphur compounds and halogens."
+  },
+  {
+    "name": "Transition and Inner Transition Elements",
+    "slug": "transition-and-inner-transition-elements",
+    "summary": "d-block and f-block elements, electronic configuration, oxidation states, colour, magnetism, catalysis and complexes."
+  },
+  {
+    "name": "Coordination Chemistry",
+    "slug": "coordination-chemistry",
+    "summary": "Werner theory, ligands, coordination number, nomenclature, isomerism, VBT and CFT."
+  },
+  {
+    "name": "Solid State",
+    "slug": "solid-state",
+    "summary": "Crystalline and amorphous solids, unit cells, packing efficiency, defects and solid properties."
+  },
+  {
+    "name": "Chemical Kinetics",
+    "slug": "chemical-kinetics",
+    "summary": "Rate law, order, molecularity, integrated rate equations, half-life, collision theory and Arrhenius equation."
+  },
+  {
+    "name": "Ionic Equilibrium",
+    "slug": "ionic-equilibrium",
+    "summary": "Acid-base theories, pH, ionisation, common ion effect, buffers, salt hydrolysis and solubility product."
+  },
+  {
+    "name": "Electro Chemistry",
+    "slug": "electro-chemistry",
+    "summary": "Conductivity, Kohlrausch law, galvanic cells, Nernst equation, electrolysis, batteries and corrosion."
+  },
+  {
+    "name": "Surface Chemistry",
+    "slug": "surface-chemistry",
+    "summary": "Adsorption, catalysis, colloids, Tyndall effect, coagulation and emulsions."
+  },
+  {
+    "name": "Hydroxy Compounds and Ethers",
+    "slug": "hydroxy-compounds-and-ethers",
+    "summary": "Alcohols, phenols and ethers: classification, preparation, acidity and chemical reactions."
+  },
+  {
+    "name": "Carbonyl Compounds and Carboxylic Acids",
+    "slug": "carbonyl-compounds-and-carboxylic-acids",
+    "summary": "Aldehydes, ketones, nucleophilic addition, named reactions, carboxylic acid preparation and acidity."
+  },
+  {
+    "name": "Organic Nitrogen Compounds",
+    "slug": "organic-nitrogen-compounds",
+    "summary": "Nitro compounds, amines, basicity, diazonium salts and characteristic reactions."
+  },
+  {
+    "name": "Biomolecules",
+    "slug": "biomolecules",
+    "summary": "Carbohydrates, glucose, fructose, proteins, amino acids, nucleic acids, vitamins and hormones."
+  },
+  {
+    "name": "Chemistry in Everyday Life",
+    "slug": "chemistry-in-everyday-life",
+    "summary": "Drugs, food additives, preservatives, artificial sweeteners, soaps, detergents and polymers."
+  }
+]
